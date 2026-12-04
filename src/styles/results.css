@@ -39,3 +39,8 @@
 .trace-capture p { margin: 6px 0; font-size: 13px; }
 .trace-pad { aspect-ratio: 1.75; margin-bottom: 0; touch-action: none; cursor: crosshair; }
 .trace-pad circle { fill: var(--muted); }
+.score-block { border-top: 1px solid var(--line); padding-top: 13px; margin-top: 15px; display: grid; gap: 9px; }
+.score-block:first-of-type { border-top: 0; }
+.score-block h3 { display: flex; align-items: center; gap: 9px; margin-bottom: 0; }
+.score-block .form-grid.compact { grid-template-columns: minmax(0,1fr) auto; align-items: end; }
+.score-block .actions { margin: 0; }
